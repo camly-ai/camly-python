@@ -14,7 +14,7 @@ print(run["result"]["flagged"], run["result"]["description"])
 ## Install
 
 ```bash
-pip install git+https://github.com/o-messai/camly-python
+pip install camly
 ```
 
 Python 3.8+, standard library only.
