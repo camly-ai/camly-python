@@ -22,7 +22,7 @@ dependencies = []
 [project.urls]
 Homepage = "https://camly.ai/api"
 Documentation = "https://platform.camly.ai/docs"
-Source = "https://github.com/o-messai/camly-python"
+Source = "https://github.com/camly-ai/camly-python"
 
 [tool.setuptools]
 packages = ["camly"]
