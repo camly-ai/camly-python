@@ -237,7 +237,7 @@ class Camly:
             url += "?" + urllib.parse.urlencode(_clean(params))
         data = None if json is None else _json_dumps(json)
         headers = {"Authorization": f"Bearer {self.api_key}", "Accept": "application/json",
-                   "User-Agent": "camly-python/0.1.0", **(headers or {})}
+                   "User-Agent": "camly-python/2.1.0", **(headers or {})}
         if data is not None:
             headers["Content-Type"] = "application/json"
         attempt = 0

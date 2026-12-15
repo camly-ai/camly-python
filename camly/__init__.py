@@ -13,4 +13,4 @@ from .client import Camly, CamlyError
 from .webhooks import verify_webhook
 
 __all__ = ["Camly", "CamlyError", "verify_webhook"]
-__version__ = "0.1.0"
+__version__ = "2.1.0"
